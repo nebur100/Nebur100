@@ -3,7 +3,7 @@
   <h3>Freelance SAP Consultant · SAP Security & Authorizations · SAP BTP Development</h3>
   <p>CAP · ABAP Cloud / RAP · SAP S/4HANA · SAP HANA Cloud</p>
   <p>
-    <a href="https://www.linkedin.com/in/ruben-moreno-riera-a07292105">LinkedIn</a> ·
+    <a href="mailto:ruben.moreno.riera83@gmail.com">ruben.moreno.riera83@gmail.com</a> ·
     <a href="mailto:armr83@hotmail.com">armr83@hotmail.com</a> ·
     Huelva, Spain · Remote
   </p>
