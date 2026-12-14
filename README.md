@@ -1,36 +1,46 @@
 <div align="center">
-  <h1>Hey , soy Rubén</h1>
-  <h3>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</h3>
+  <h1>Hi, I'm Rubén 👋</h1>
+  <h3>Freelance SAP Consultant · SAP Security & Authorizations · SAP BTP Development</h3>
+  <p>CAP · ABAP Cloud / RAP · SAP S/4HANA · SAP HANA Cloud</p>
+  <p>
+    <a href="https://www.linkedin.com/in/ruben-moreno-riera-a07292105">LinkedIn</a> ·
+    <a href="mailto:armr83@hotmail.com">armr83@hotmail.com</a> ·
+    Huelva, Spain · Remote
+  </p>
 </div>
 
 ---
 
-### Sobre Mí
+### About me
 
-Soy un profesional apasionado por la **calidad del software** y el desarrollo Frontend. Mi objetivo es crear soluciones robustas y fiables, con una gran atención al detalle. Me adapto rápidamente a nuevas tecnologías y disfruto resolviendo retos complejos. Mi experiencia con **metodologías ágiles** como Scrum me permite colaborar de forma fluida y gestionar proyectos de manera efectiva.
+SAP consultant with **four SAP certifications (2026)** and a postgraduate specialization in **Cybersecurity**.
+I design **least-privilege SAP authorizations** (Fiori business roles, PFCG, SU24, STAUTHTRACE) and build **backend services on SAP BTP** (CAP on SAP HANA Cloud, RAP business objects in ABAP Cloud).
+Background in Java/Kotlin back-end development and 11 years in finance and administration.
 
-### Mis Habilidades Clave
+🟢 **Available for freelance projects** in SAP security/authorizations and SAP BTP / ABAP development.
 
-| Categoría | Tecnologías y Herramientas |
+### SAP certifications
+
+- SAP Certified – Security Administrator
+- SAP Certified – Backend Developer – SAP Cloud Application Programming Model
+- SAP Certified – Backend Developer – ABAP Cloud
+- SAP Certified – Integration Developer
+
+### SAP projects
+
+| Project | What it shows |
 | :--- | :--- |
-| **Lenguajes** | `Kotlin` `Java` `HTML` `CSS` `SQL` |
-| **Frameworks** | `Jetpack Compose` `APIs REST` |
-| **Bases de Datos** | `MySQL` `Firebase` |
-| **Herramientas de Dev** | `Android Studio` `Visual Studio Code` `Git` `GitHub` |
-| **Metodologías** | `Metodologías Ágiles` `Jira` |
+| [**sap-fiori-authorization-lab**](https://github.com/nebur100/sap-fiori-authorization-lab) | Least-privilege Fiori business role in SAP S/4HANA 2023: catalog, PFCG, org levels, S_SERVICE, STAUTHTRACE, transport |
+| [**cap-warehouse-orders**](https://github.com/nebur100/cap-warehouse-orders) | CAP (Node.js) OData V4 service: validations, actions, computed fields without N+1, HANA Cloud, MTA on BTP |
+| [**abap-flight-network**](https://github.com/nebur100/abap-flight-network) | ABAP Cloud & RAP: OO ABAP, T100 exceptions, ABAP SQL, RAP BO with draft and validations, CDS access control |
+| [**cap-logistics-btp**](https://github.com/nebur100/cap-logistics-btp) | CAP service deployed to SAP BTP Cloud Foundry with SAP HANA Cloud |
 
-###  Proyectos Destacados
+### Skills
 
-[![Proyecto 1](https://github-readme-stats.vercel.app/api/pin/?username=nebur100&repo=Placas-Front&show_icons=true&title_color=3498db&icon_color=3498db&text_color=333)](https://github.com/nebur100/Placas-Front)
-
-[![Proyecto 2](https://github-readme-stats.vercel.app/api/pin/?username=nebur100&repo=Calculadora&show_icons=true&title_color=3498db&icon_color=3498db&text_color=333)](https://github.com/nebur100/Calculadora)
-
-### Estadísticas de GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nebur100&show_icons=true&hide_title=true&icon_color=3498db&text_color=333&rank_label=Rank&bg_color=ffffff&border_color=e0e0e0&theme=default)
-
----
-
-### Conectemos
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-ruben-moreno-riera-a07292105/)
+| Area | Tools |
+| :--- | :--- |
+| **SAP Security** | `PFCG` `SU24` `SU01` `STAUTHTRACE` `Fiori Launchpad` `S_SERVICE` `SoD` `CDS access control` |
+| **SAP Development** | `CAP` `CDS` `ABAP Cloud` `RAP` `ABAP SQL` `OData V4` |
+| **SAP BTP** | `Cloud Foundry` `SAP HANA Cloud` `MTA` `Business Application Studio` `ADT (Eclipse)` `Integration Suite` |
+| **Security** | `Secure code review` `SAST` `OWASP Top 10` `Threat modeling` `Hardening` |
+| **Other** | `Java` `Kotlin` `Python` `SQL` `Git` `Docker` `Linux` `Jira` `Scrum` |
