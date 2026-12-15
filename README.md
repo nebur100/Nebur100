@@ -1,16 +1,15 @@
 <div align="center">
-  <h1>Hi, I'm Rubén </h1>
+  <h1>Hi, I'm Rubén</h1>
   <h3>Freelance SAP Consultant · SAP Security & Authorizations · SAP BTP Development</h3>
   <p>CAP · ABAP Cloud / RAP · SAP S/4HANA · SAP HANA Cloud</p>
   <p>
-    <a href="mailto:ruben.moreno.riera83@gmail.com">ruben.moreno.riera83@gmail.com</a> ·
-    <a href="mailto:armr83@hotmail.com">armr83@hotmail.com</a> ·
-    <a href="https://www.linkedin.com/in/ruben-moreno-riera-sap">LinkedIn</a> ·
-        <a href="https://nebur100.github.io">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/ruben-moreno-riera-sap">LinkedIn</a> ·
-    <a href="mailto:ruben.moreno.riera83@gmail.com">ruben.moreno.riera83@gmail.com</a> ·
-    Huelva, Spain · Remote
+    <a href="https://nebur100.github.io"><b>Portfolio</b></a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/ruben-moreno-riera-sap"><b>LinkedIn</b></a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="mailto:ruben.moreno.riera83@gmail.com"><b>Email</b></a>
   </p>
+  <p>Huelva, Spain · Remote</p>
 </div>
 
 ---
