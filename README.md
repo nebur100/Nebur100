@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Rubén 👋</h1>
+  <h1>Hi, I'm Rubén </h1>
   <h3>Freelance SAP Consultant · SAP Security & Authorizations · SAP BTP Development</h3>
   <p>CAP · ABAP Cloud / RAP · SAP S/4HANA · SAP HANA Cloud</p>
   <p>
